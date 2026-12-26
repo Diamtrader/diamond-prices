@@ -1,9 +1,9 @@
 name: Aggiorna prezzi diamanti
 
 on:
+  workflow_dispatch:
   schedule:
     - cron: '17 6 1 * *'
-  workflow_dispatch:
 
 permissions:
   contents: write
@@ -13,9 +13,14 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - name: Scarica i file
+        uses: actions/checkout@v4
 
-      - run: python3 update.py
+      - name: Mostra i file
+        run: ls -la
+
+      - name: Aggiorna prezzi
+        run: python3 "$GITHUB_WORKSPACE/update.py"
 
       - name: Salva prezzi
         run: |
