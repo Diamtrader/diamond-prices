@@ -19,8 +19,11 @@ jobs:
       - name: Mostra i file
         run: ls -la
 
-      - name: Aggiorna prezzi
-        run: python3 "$GITHUB_WORKSPACE/update.py"
+           - name: Aggiorna prezzi
+        run: |
+          git show "$GITHUB_SHA:update.py" > "$RUNNER_TEMP/update.py"
+          git show "$GITHUB_SHA:prices.json" > prices.json
+          python3 "$RUNNER_TEMP/update.py"
 
       - name: Salva prezzi
         run: |
