@@ -1,7 +1,9 @@
 {
-  "natural_usd": 3393,
-  "natural_checked_at": null,
-  "natural_source": "Base iniziale Diamond Watcher",
-  "lab_usd": 413,
-  "lab_reference": "2026-12"
+  "natural_usd": 2290.88,
+  "natural_checked_at": "2026-12-26T13:41:50.808981+00:00",
+  "natural_source": "Caratlytics / Carat Hunter",
+  "lab_usd": 508.44,
+  "lab_reference": "2026-11",
+  "reference_month": "2026-11",
+  "source_url": "https://huggingface.co/datasets/carathunter/caratlytics-diamond-price-index"
 }
